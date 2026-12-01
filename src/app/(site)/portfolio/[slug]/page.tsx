@@ -43,9 +43,9 @@ const Portfolios = () => {
         </div>
       </section>
       <PortfolioDetail />
-      <div className='border-b border-primary border-opacity-30'>
+      {/* <div className='border-b border-primary border-opacity-30'>
         <Testimonial />
-      </div>
+      </div> */}
       <Portfolio />
     </>
   )

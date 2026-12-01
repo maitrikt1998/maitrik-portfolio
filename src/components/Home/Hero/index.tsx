@@ -24,15 +24,15 @@ const Hero = () => {
           <h1 className='text-midnight_text font-bold dark:text-white text-4xl md:text-5xl md:leading-[1.15]'>
             Hi, I'm Maitrik Thakkar.
             <span className='block text-blue-600 mt-2'>
-              IT Professional & Assistant Professor
+              Software Developer & Assistant Professor
             </span>
           </h1>
 
           <p className='text-grey dark:text-white/70 text-lg font-medium leading-relaxed'>
-            I am an IT professional with experience in software development
-            and a passion for teaching, technology and building practical
-            digital solutions. I enjoy turning ideas into useful applications
-            and sharing knowledge with aspiring developers.
+            I am a technology professional with experience in software development
+            and a strong interest in teaching and innovation. My work combines
+            building software applications, exploring emerging technologies and
+            helping students develop practical technical skills.
           </p>
 
           <div className='flex flex-wrap gap-4 pt-3'>
@@ -53,8 +53,7 @@ const Hero = () => {
 
           <div className='mt-8'>
             <p className='text-sm font-normal text-grey dark:text-white/60'>
-              Interested in technology, software development and academic
-              learning.
+              Passionate about technology, continuous learning and sharing knowledge.
             </p>
           </div>
         </div>
@@ -63,13 +62,13 @@ const Hero = () => {
         <div className="md:col-span-6 col-span-12 relative before:absolute before:content-[''] before:bg-[url('/images/hero/line-leyar.svg')] before:bg-no-repeat before:left-1/2 before:top-0 before:h-24 before:w-52 before:-z-10 before:-translate-x-1/2 before:-translate-y-1/2 lg:before:inline-block before:hidden after:absolute after:content-[''] after:bg-[url('/images/hero/round-leyar.svg')] after:bg-no-repeat xl:after:inline-block after:hidden after:left-0 after:bottom-0 after:h-6.25 after:w-6.25 after:-z-10 after:-translate-x-1/2 after:translate-y-1/2">
 
           <Image
-            src='/images/hero/hero-image.png'
+            src='/images/hero/Mt_Professional.png'
             alt='Maitrik Thakkar - IT Professional and Assistant Professor'
             width={350}
             height={150}
             quality={100}
             priority
-            style={{ width: '100%', height: 'auto' }}
+            className='w-full h-auto object-contain'
           />
 
         </div>

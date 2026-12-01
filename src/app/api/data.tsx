@@ -32,23 +32,25 @@ export const Progress = [
 ];
 
 export const Servicebox = [
-    {
-        icon: '/images/services/ux-design-product_1.svg',
-        title: 'UX & Product Design',
-        description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
-    },
-    {
-        icon: '/images/services/perfomance-optimization.svg',
-        title: 'Performance Optimization',
-        description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
-    },
-    {
-        icon: '/images/services/ux-design-product_2.svg',
-        title: 'UX & Products Design',
-        description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
-    },
+  {
+    icon: '/images/services/ux-design-product_1.svg',
+    title: 'Software Development',
+    description:
+      'Developing web applications and practical digital solutions using modern technologies and software development tools.',
+  },
+  {
+    icon: '/images/services/perfomance-optimization.svg',
+    title: 'Teaching & Mentoring',
+    description:
+      'Teaching programming and computer science concepts while helping students improve their practical technical skills.',
+  },
+  {
+    icon: '/images/services/ux-design-product_2.svg',
+    title: 'Technology Exploration',
+    description:
+      'Exploring new technologies, experimenting with ideas and learning how technology can solve real-world problems.',
+  },
 ]
-
 export const portfolioinfo = [
     {
         image: '/images/portfolio/cozycasa.png',

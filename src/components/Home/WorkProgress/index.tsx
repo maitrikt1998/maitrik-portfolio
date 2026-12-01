@@ -1,21 +1,25 @@
 'use client'
-import React, { useEffect, useState } from 'react'
 import Image from 'next/image'
-import { Progress as ProgressData } from '@/app/api/data' // Assuming Progress is correctly imported
-
-// Define the interface for ProgressItem
-interface ProgressItem {
-  title: string
-  Progress: number
-}
 
 const Progresswork = ({ isColorMode }: { isColorMode: Boolean }) => {
-  const [progressValues, setProgressValues] = useState<ProgressItem[]>([]) // Initialize with ProgressItem[]
 
-  useEffect(() => {
-    // Fetch progress data or use static data (Progress array)
-    setProgressValues(ProgressData)
-  }, [])
+  const interests = [
+    {
+      title: 'Software Development',
+      description:
+        'Building web applications and exploring modern technologies to solve practical problems.',
+    },
+    {
+      title: 'Teaching & Knowledge Sharing',
+      description:
+        'Helping students understand programming concepts and develop practical technical skills.',
+    },
+    {
+      title: 'Learning & Innovation',
+      description:
+        'Exploring new technologies, experimenting with ideas and continuously improving my knowledge.',
+    },
+  ]
 
   return (
     <section
@@ -24,13 +28,16 @@ const Progresswork = ({ isColorMode }: { isColorMode: Boolean }) => {
           ? 'dark:bg-darklight bg-section'
           : 'dark:bg-darkmode bg-white'
       }`}
-      id='about'>
+      id='about'
+    >
       <div className='container mx-auto max-w-6xl px-4'>
         <div className='grid md:grid-cols-12 items-center gap-7'>
+
+          {/* Left Image */}
           <div className='md:col-span-6'>
             <Image
               src='/images/work-progress/progress-work.png'
-              alt='logo'
+              alt='About Maitrik Thakkar'
               width={375}
               height={0}
               quality={100}
@@ -38,45 +45,56 @@ const Progresswork = ({ isColorMode }: { isColorMode: Boolean }) => {
               className='md:block hidden'
             />
           </div>
+
+          {/* Right Content */}
           <div
             className='md:col-span-6'
             data-aos='fade-left'
             data-aos-delay='200'
-            data-aos-duration='1000'>
+            data-aos-duration='1000'
+          >
             <div className='flex gap-2 items-center'>
               <span className='w-3 h-3 rounded-full bg-success'></span>
               <span className='font-medium text-midnight_text text-sm dark:text-white/50'>
-                build everything
+                A LITTLE ABOUT ME
               </span>
             </div>
-            <h2 className='pt-9 pb-8 text-midnight_text font-bold dark:text-white text-4xl'>
-              Build amazing websites and landing pages with ease
+
+            <h2 className='pt-9 pb-6 text-midnight_text font-bold dark:text-white text-4xl'>
+              Technology, Development & Teaching
             </h2>
-            <p className='text-gray dark:text-white/70 text-base font-semibold'>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis
-              ipsum suspendisse ultrices gravida.
+
+            <p className='text-grey dark:text-white/70 text-base leading-relaxed'>
+              I'm Maitrik Thakkar, an IT professional and Assistant Professor
+              interested in technology, software development and education.
+              I enjoy building practical digital solutions, exploring new
+              technologies and sharing knowledge with others.
             </p>
 
-            <div className='block mx-auto pt-12'>
-              {progressValues.map((item, index) => (
+            <p className='text-grey dark:text-white/70 text-base leading-relaxed mt-4'>
+              My journey combines hands-on software development experience
+              with teaching and continuous learning. I believe in learning
+              by building, experimenting and sharing ideas.
+            </p>
+
+            {/* Areas of Interest */}
+            <div className='block mx-auto pt-8'>
+              {interests.map((item, index) => (
                 <div
                   key={index}
-                  className='progress_bar_item flex flex-wrap mb-8'>
-                  <div className='flex-1 w-auto text-sm font-normal text-grey mb-2 dark:text-white/50'>
+                  className='flex flex-col gap-2 mb-6'
+                >
+                  <h3 className='text-midnight_text dark:text-white text-lg font-semibold'>
                     {item.title}
-                  </div>
-                  <div className='item_value shrink text-sm font-normal text-grey mb-2 dark:text-white/50'>
-                    {item.Progress}%
-                  </div>
-                  <div className='relative h-1 w-full bg-primary/30 rounded-md'>
-                    <div
-                      className='progress absolute left-0 top-0 bottom-0 h-full bg-primary rounded-md duration-100 ease-in-out'
-                      style={{ width: `${item.Progress}%` }}></div>
-                  </div>
+                  </h3>
+
+                  <p className='text-grey dark:text-white/60 text-sm leading-relaxed'>
+                    {item.description}
+                  </p>
                 </div>
               ))}
             </div>
+
           </div>
         </div>
       </div>
